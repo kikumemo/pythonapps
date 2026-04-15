@@ -1,0 +1,31 @@
+import random
+import time
+
+def kuji():
+    print("=== 簡易くじびきアプリ ===")
+    
+    # 参加者の入力
+    members_input = input("参加者をカンマ（,）区切りで入力してください: ")
+    members = [m.strip() for m in members_input.split(",") if m.strip()]
+
+    if not members:
+        print("エラー: 参加者が入力されていません。")
+        return
+
+    print(f"\n現在の参加者: {members}")
+    print("ドラムロール開始！")
+    
+    # 少し演出を入れる
+    for i in range(3, 0, -1):
+        print(f"{i}...")
+        time.sleep(1)
+
+    # 抽選
+    winner = random.choice(members)
+    
+    print("\n" + "*" * 20)
+    print(f"🎉 当選者は 【{winner}】 さんです！ 🎉")
+    print("*" * 20)
+
+if __name__ == "__main__":
+    kuji()
