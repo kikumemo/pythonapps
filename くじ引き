@@ -15,7 +15,7 @@ def kuji():
     print(f"\n現在の参加者: {members}")
     print("ドラムロール開始！")
     
-    # 少し演出を入れる
+    # 少しだけ演出を入れる
     for i in range(3, 0, -1):
         print(f"{i}...")
         time.sleep(1)
